@@ -132,6 +132,8 @@ h2 span { color: var(--accent); }
 .project-preview small { z-index: 1; color: rgba(255,255,255,.8); font-size: 8px; letter-spacing: .25em; }
 .onestride-preview { background: linear-gradient(135deg, #274a62, #7395a5); }
 .party-preview { background: linear-gradient(135deg, #a45b42, #e3ad85); }
+.catalog-preview { background: linear-gradient(135deg, #315b68, #72a5a5); }
+.booking-preview { background: linear-gradient(135deg, #5d5878, #a29ab7); }
 .project-body { padding: 17px; }
 .project-kicker { color: var(--subtle); font-size: 7px; }
 .project-body h3 { margin: 5px 0; font-size: 16px; }
@@ -194,6 +196,9 @@ h2 span { color: var(--accent); }
   h2 { font-size: 30px; }
   .lead { font-size: 13px; }
   .site-footer { gap: 10px; font-size: 8px; }
+}
+@media (max-width: 600px) {
+  .project-grid { grid-template-columns: 1fr; }
 }
 
 /* ========================================
